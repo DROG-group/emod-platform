@@ -31,7 +31,7 @@ A comprehensive e-learning platform by SAUFEX offering 59+ modules on countering
 
 ### Prerequisites
 
-- Node.js 18+ and npm
+- Node.js 22+ and npm
 
 ### Installation
 
